@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Panto</title>
+     <link href="./src/output.css" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body class="text-white font-[Gilroy-Medium] overflow-x-hidden ">
+
+  <style>
+        .swiper {
+            width: 100%;
+            height: fit-content;
+            padding: 20px 0;
+        }
+        
+        .swiper-slide {
+            width: 300px !important; 
+            height: fit-content; 
+        }
+        
+        .product-card {
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Custom navigation buttons */
+        .swiper-button-next,
+        .swiper-button-prev {
+            background: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .swiper-button-next:after,
+        .swiper-button-prev:after {
+            font-size: 20px;
+            color: #333;
+        }
+    </style>  
+
+
+<header class="absolute  w-screen top-0 left-0  flex justify-around  items-center
+text-white tracking-wide h-20
+">
+
+    <p class="brand-name font-[Gilroy-Bold] font-bold text-2xl">Panto</p>
+
+    <nav class="hidden  sm:flex justify-around items-center gap-15 ">
+<a class="flex justify-center items-center gap-2">Furniture <img  src="assets/images/Vector.svg" alt=""/> </a>
+<a>Shop</a>
+<a>About us</a>
+<a>Contact</a>
+    </nav>
+
+    <i class="fa-solid fa-bars  flex  sm:hidden "></i>
+
+<div class="bag">
+    <img  src="assets/images/Bag.svg" alt=""/>
+</div>
+    
+</header>
+
+
+<main class="[&>*]:mb-50">
+
+
+<section class=" first-section   w-screen h-screen  bg-[url(../assets/images/Rectangle1441.png)] 
+ bg-center  bg-cover bg-no-repeat 
+ flex justify-center
+items-center  
+ ">
+
+
+ <div class=" flex flex-col justify-center items-center gap-10">
+    <h1 class=" text-3xl  font-[Gilroy-Bold] font-bold sm:text-6xl capitalize
+    align-center text-center
+    ">Make your interior more <br/>
+minimalistic & modern</h1>
+
+<p class="font-[Gilroy-Regular] opacity-70 text-[15px]  sm:text-xl  align-center text-center">Turn your room with panto into a lot more minimalist <br/> and modern with ease and speed</p>
+
+ <div class="search flex justify-center items-center relative w-fit 
+ ">
+<input   placeholder="Search furniture" class=" bg-white/20  border outline-none border-white rounded-3xl  sm:text-lg  text-sm w-30 h-5  sm:h-13 sm:w-80 p-5 font-[Gilroy-Regular]" >
+<div class="icon absolute right-3 bg-[#E58411]
+rounded-3xl p-3 
+w-5 h-5
+sm:w-10 sm:h-10
+"><img  class="w-full h-full" src="./assets/images/lens.svg" alt=""/></div>
+ </div>
+ </div>
+    </section>
+
+
+
+    <section class="second-section text-black
+    flex justify-around items-center
+   
+    lg:flex-col
+    lg:gap-10
+    flex-row
+
+    ">
+    
+       <div class="left w-fit">
+
+           <h2 class="font-[Gilroy-Bold] font-bold text-4xl capitalize">
+               Why <br/>
+       Choosing Us
+           </h2>
+       </div>
+
+    <div class="right  flex justify-around align-center
+     lg:flex-row
+    flex-col 
+    gap-10
+    
+    ">
+
+        <div class="w-70 [&>*]:mb-1 ">
+            <p class="font-[Gilroy-Bold] text-xl
+            font-bold  text-[#1E1E1E]
+            ">Luxury facilities</p>
+            <p class="font-lg  text-[#1E1E1E] ">The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+    
+            <p class="flex justify-start align-center gap-3  text-[#E58411]">
+                <span>More Info</span> 
+                <img class="w-6 h-4 object-fit" src="assets/images/arrow.png">
+            </p>
+        </div>
+        <div class="w-70 [&>*]:mb-1 ">
+            <p class="font-[Gilroy-Bold] text-xl
+            font-bold  text-[#1E1E1E]
+            ">Affordable Price</p>
+            <p class="font-lg  text-[#1E1E1E] ">You can get a workspace of the highst quality at an affordable price and still enjoy the facilities that are oly here.</p>
+    
+            <p class="flex justify-start align-center gap-3  text-[#E58411]">
+                <span>More Info</span> 
+                <img class="w-6 h-4 object-fit" src="assets/images/arrow.png">
+            </p>
+        </div>
+        <div class="w-70 [&>*]:mb-1 ">
+            <p class="font-[Gilroy-Bold] text-xl
+            font-bold  text-[#1E1E1E]
+            ">Many Choices</p>
+            <p class="font-lg  text-[#1E1E1E] ">We provide many unique work space choices so that you can choose the workspace to your liking.</p>
+    
+            <p class="flex justify-start align-center gap-3  text-[#E58411]">
+                <span>More Info</span> 
+                <img class="w-6 h-4 object-fit" src="assets/images/arrow.png">
+            </p>
+        </div>
+    
+    </div>
+    
+    
+    
+    </section>
+    
+    
+    <section class="third-section bg-[#F7F7F7]
+    flex  flex-col justify-center items-center p-5
+    lg:
+    ">
+
+        <h2 class="font-[Gilroy-Bold]   w-fit text-black font-bold text-4xl capitalize">
+        Best Selling Product
+           </h2>
+
+    
+           <div class="categ mt-5  w-fit bg-[#EEEEEE] 
+            rounded-3xl  
+            ">
+            <ul class="flex justify-around items-center px-5 py-1 gap-10 text-black
+            [&>*]:text-[#1E1E1E] [&>*]:rounded-2xl [&>*]:px-4 [&>*]:py-2
+            categ-list
+            ">
+<!--             list by js
+ -->            </ul>
+
+           </div>
+    
+
+           <div class=" mt-10   swiper mySwiper
+
+">
+            <div class=" slides [&>*]:text-[#0D1B39]   swiper-wrapper">
+
+                <!--             slides by js
+                 -->      
+            </div>
+
+          
+
+
+ <!-- Navigation buttons -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        
+</div>
+    
+           
+        
+    </section>
+
+
+
+
+<div class="fourth-section flex md:justify-start align-center gap-20
+sm:flex-row
+flex-col
+justify-center
+h-fit
+w-screen
+">
+
+    <div class="images relative w-fit">
+        <img class="w-130 h-70" src="assets/images/blur1 (2).png" />
+        <img class="absolute  bottom-0 w-80 h-90  " src="assets/images/blur1 (1).png" />
+        <img  class="z-100 w-110 absolute bottom-0 left-0" src="assets/images/Rectangle1446.png" />
+        
+    </div>
+    <div class="text w-100 [&>*]:mb-3">
+        <p class="text-[#E58411]">experiences</p>
+        <h2 class="font-[Gilroy-Bold]   w-fit text-black font-bold text-4xl capitalize">we provide you the best experience</h2>
+        <p class="font-lg  text-[#1E1E1E]">You don’t have to worry about the result because all of these interiors are made by people who are professionals in their fields with an elegant and lucurious style and with premium quality materials</p>
+            <p class="flex justify-start align-center gap-3  text-[#E58411]">
+                <span>More Info</span> 
+                <img class="w-6 h-4 object-fit" src="assets/images/arrow.png">
+            </p>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</main>
+    
+
+
+
+
+
+
+  <footer class="w-screen  sm:h-70 bg-[#F7F7F7] text-black p-10 
+   flex flex-col sm:justify-center  gap-15
+   flex-col
+   justify-start
+   ">
+
+    <div class="top flex sm:justify-around items-center
+     sm:flex-row
+    flex-col
+    justify-start
+   
+    ">
+
+    <section class="w-50 [&>*]:mb-3   sm:flex-row
+    flex-col ">
+        <p class="text-lg">Panto</p>
+<p class="text-[#1E1E1E] text-sm ">The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+    </section>
+
+
+    <section class="w-50 [&>*]:mb-3   sm:flex-row">
+        <p class="text-[#F6973F] text-lg mb-3">Services</p>
+        <ul class="[&>*]:mb-3">
+            <li class="text-sm">
+                Email Marketing
+            </li>
+            <li>Campaigns</li>
+            <li>Branding</li>
+        </ul>
+    </section>
+
+    <section class="w-50 [&>*]:mb-3   sm:flex-row">
+        <p class="text-[#F6973F] text-lg mb-3">Furniture</p>
+        <ul class="[&>*]:mb-3">
+            <li class="text-sm">
+                Bed
+            </li>
+            <li>chair</li>
+            <li>ALl</li>
+        </ul>
+    </section>
+
+    <section class="w-50 [&>*]:mb-3   sm:flex-row">
+        <p class="text-[#F6973F] text-lg mb-3">Follow Us</p>
+        <ul class="[&>*]:mb-3">
+            <li class="text-sm">
+Facebook            </li>
+            <li>Twitter</li>
+            <li>Instagram</li>
+        </ul>
+    </section>
+
+</div>
+<div class="down flex justify-around  items-center">
+<div class="left text-sm text-[#1E2833]" > <p>Copyright © 2021</p></div>
+<div class="right text-sm flex justify-center items-center gap-5"><p>Terms & Conditions</p>
+<p>Privacy Policy</p></div>
+</div>
+
+
+  </footer>
+
+
+   <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script>
+        // Initialize Swiper
+        const swiper = new Swiper('.mySwiper', {
+            // Optional parameters
+            direction: 'horizontal',
+            loop: true,
+            slidesPerView: 1,
+            spaceBetween: 30,
+            
+            // If we need pagination
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+
+
+</html>
